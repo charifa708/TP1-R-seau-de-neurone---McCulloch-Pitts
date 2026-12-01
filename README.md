@@ -1,4 +1,4 @@
-# TP1-R-seau-de-neurone---McCulloch-Pitts
+
 class McCullochPitts:
 
     def neurone(self, entrees, poids, seuil):
